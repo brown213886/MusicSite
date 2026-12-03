@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meek Mill | History</title>
+  <style>
+:root {
+  --bg: #080d18;
+  --panel: #111b2d;
+  --gold: #e5b85c;
+  --text: #f4f1e9;
+  --muted: #b8c1d1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: Arial, Helvetica, sans-serif; line-height: 1.65;
+}
+header {
+  padding: 22px 7%; display: flex; justify-content: space-between;
+  align-items: center; gap: 18px; flex-wrap: wrap;
+  border-bottom: 1px solid #29354a; background: #0b1220;
+}
+.brand { color: var(--gold); font-weight: 800; letter-spacing: 2px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+nav a { color: var(--text); font-weight: 700; }
+nav a:hover { color: var(--gold); }
+main { width: min(1050px, 88%); margin: 42px auto 70px; }
+.hero {
+  background: linear-gradient(120deg, rgba(8,13,24,.96), rgba(8,13,24,.48)),
+              url('philadelphia-music-scene.png') center/cover;
+  min-height: 390px; display: flex; align-items: center;
+  padding: 42px; border: 1px solid #34415a; border-radius: 18px;
+}
+.hero-copy { max-width: 620px; }
+.eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-size: .82rem; }
+h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.02; margin: 10px 0 18px; }
+h2 { color: var(--gold); margin-top: 34px; }
+p, li { color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 24px; }
+.card { background: var(--panel); border: 1px solid #29354a; padding: 22px; border-radius: 14px; }
+.card h3 { margin-top: 0; color: var(--text); }
+.button {
+  display: inline-block; background: var(--gold); color: #101521;
+  font-weight: 800; padding: 11px 18px; border-radius: 7px; margin: 8px 10px 0 0;
+}
+.button:hover { text-decoration: none; background: #f2d28c; }
+.feature-image { width: 100%; max-height: 430px; object-fit: cover; border-radius: 15px; border: 1px solid #34415a; }
+.song-list { padding-left: 22px; }
+.song-list li { padding: 7px 0; }
+footer { border-top: 1px solid #29354a; padding: 22px 7%; color: #8e9aaf; font-size: .9rem; }
+.small { font-size: .9rem; }
+@media (max-width: 600px) {
+  header { align-items: flex-start; flex-direction: column; }
+  .hero { padding: 25px; min-height: 330px; }
+}
+</style>
+</head>
+<body>
+
+    <header>
+      <div class="brand">MEEK MILL | MUSIC PROFILE</div>
+      <nav>
+        <a href="index.html" >Home</a>
+        <a href="history.html" aria-current='page'>History</a>
+        <a href="songs.html" >Songs</a>
+      </nav>
+    </header>
+
+<main>
+  <p class="eyebrow">Artist background</p>
+  <h1>Meek Mill: The Journey</h1>
+  <img class="feature-image" src="philadelphia-music-scene.png" alt="Original nighttime Philadelphia-inspired skyline with music recording equipment">
+  <h2>Early life and Philadelphia roots</h2>
+  <p>Meek Mill was born Robert Rihmeek Williams on May 6, 1987, in Philadelphia, Pennsylvania. He grew up in the city and developed an interest in hip-hop while young. He sharpened his skills through rap battles and early music projects, building a local reputation before reaching a wider audience.</p>
+  <h2>Mixtapes and a wider audience</h2>
+  <p>During the late 2000s and early 2010s, Meek released a series of mixtapes, including projects in the <em>Flamers</em> and <em>Dreamchasers</em> series. In 2011, he joined Rick Ross's Maybach Music Group and appeared on the label compilation <em>Self Made, Vol. 1</em>. The song “Ima Boss” helped introduce him to a much larger audience.</p>
+  <h2>Studio albums and recognition</h2>
+  <p>His debut studio album, <em>Dreams and Nightmares</em>, arrived in 2012. He followed it with <em>Dreams Worth More Than Money</em> (2015), <em>Wins &amp; Losses</em> (2017), <em>Championships</em> (2018), and <em>Expensive Pain</em> (2021). <em>Championships</em> included “Going Bad” with Drake and received a Grammy nomination for Best Rap Album.</p>
+  <h2>Beyond the music</h2>
+  <p>Meek Mill has also spoken publicly about criminal justice reform and became a co-founder of the REFORM Alliance, an organization focused on changing probation and parole systems. His public work and music have kept attention on his experiences and his connection to Philadelphia.</p>
+  <p class="small">Background information summarized from AllMusic's artist biography and Apple Music's artist profile.</p>
+  <p><a class="button" href="index.html">Back to home</a><a class="button" href="songs.html">Explore songs</a></p>
+</main>
+
+<footer>Student project website about Meek Mill. All pages and artwork are stored locally in this repository.</footer>
+</body>
+</html>

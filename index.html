@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meek Mill | Home</title>
+  <style>
+:root {
+  --bg: #080d18;
+  --panel: #111b2d;
+  --gold: #e5b85c;
+  --text: #f4f1e9;
+  --muted: #b8c1d1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: Arial, Helvetica, sans-serif; line-height: 1.65;
+}
+header {
+  padding: 22px 7%; display: flex; justify-content: space-between;
+  align-items: center; gap: 18px; flex-wrap: wrap;
+  border-bottom: 1px solid #29354a; background: #0b1220;
+}
+.brand { color: var(--gold); font-weight: 800; letter-spacing: 2px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+nav a { color: var(--text); font-weight: 700; }
+nav a:hover { color: var(--gold); }
+main { width: min(1050px, 88%); margin: 42px auto 70px; }
+.hero {
+  background: linear-gradient(120deg, rgba(8,13,24,.96), rgba(8,13,24,.48)),
+              url('philadelphia-music-scene.png') center/cover;
+  min-height: 390px; display: flex; align-items: center;
+  padding: 42px; border: 1px solid #34415a; border-radius: 18px;
+}
+.hero-copy { max-width: 620px; }
+.eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-size: .82rem; }
+h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.02; margin: 10px 0 18px; }
+h2 { color: var(--gold); margin-top: 34px; }
+p, li { color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 24px; }
+.card { background: var(--panel); border: 1px solid #29354a; padding: 22px; border-radius: 14px; }
+.card h3 { margin-top: 0; color: var(--text); }
+.button {
+  display: inline-block; background: var(--gold); color: #101521;
+  font-weight: 800; padding: 11px 18px; border-radius: 7px; margin: 8px 10px 0 0;
+}
+.button:hover { text-decoration: none; background: #f2d28c; }
+.feature-image { width: 100%; max-height: 430px; object-fit: cover; border-radius: 15px; border: 1px solid #34415a; }
+.song-list { padding-left: 22px; }
+.song-list li { padding: 7px 0; }
+footer { border-top: 1px solid #29354a; padding: 22px 7%; color: #8e9aaf; font-size: .9rem; }
+.small { font-size: .9rem; }
+@media (max-width: 600px) {
+  header { align-items: flex-start; flex-direction: column; }
+  .hero { padding: 25px; min-height: 330px; }
+}
+</style>
+</head>
+<body>
+
+    <header>
+      <div class="brand">MEEK MILL | MUSIC PROFILE</div>
+      <nav>
+        <a href="index.html" aria-current='page'>Home</a>
+        <a href="history.html" >History</a>
+        <a href="songs.html" >Songs</a>
+      </nav>
+    </header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">Philadelphia • Hip-Hop • Music</div>
+      <h1>Meek Mill</h1>
+      <p>Explore the music and career of Robert Rihmeek Williams, known professionally as Meek Mill. From Philadelphia mixtapes to major-label albums, his story is closely connected to the city where he grew up.</p>
+      <a class="button" href="history.html">Explore his story</a>
+      <a class="button" href="songs.html">View notable songs</a>
+    </div>
+  </section>
+  <section>
+    <h2>About this site</h2>
+    <p>This three-page fan-style profile introduces Meek Mill, summarizes key moments in his career, and highlights several of his well-known songs. The pages link to one another and use a locally stored image so the website does not depend on remote image services.</p>
+    <div class="cards">
+      <article class="card"><h3>His background</h3><p>Learn about his Philadelphia roots, early battle-rap experience, and rise through mixtapes.</p><a href="history.html">Read the history →</a></article>
+      <article class="card"><h3>His music</h3><p>Explore a selection of popular tracks from different stages of his career.</p><a href="songs.html">See the song list →</a></article>
+    </div>
+  </section>
+</main>
+
+<footer>Student project website about Meek Mill. All pages and artwork are stored locally in this repository.</footer>
+</body>
+</html>
